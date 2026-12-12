@@ -2,7 +2,9 @@
 
 A 3D, scrubbable history of New York City's water supply: reservoirs, dams, aqueducts and tunnels, from the Croton system of the 1830s to the Delaware Aqueduct bypass, rendered for the web.
 
-Plan: [NYC Water History in 3D](https://claude.ai/artifact/7ar4CxqWiGdjeNMVFFmz3P). The MVP covers the whole system at low fidelity, with the Ashokan valley reconstructed in detail.
+*How New York was quenched.* Live at <https://dechov.github.io/catchment/>.
+
+The intent, design decisions, pipeline notes, open work and research behind it are in [docs/](docs/README.md): start with [vision.md](docs/vision.md) and [roadmap.md](docs/roadmap.md). The original plan: [NYC Water History in 3D](https://claude.ai/artifact/7ar4CxqWiGdjeNMVFFmz3P).
 
 ## Run the 3D scene
 
